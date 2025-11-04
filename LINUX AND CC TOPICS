@@ -1,0 +1,175 @@
+🧩 Module 1: Linux Programming (12 Theory + 12 Lab)
+🔹 1. Linux Fundamentals
+
+History and Evolution of Linux
+
+The GNU Movement and GPL
+
+Linux Architecture and Structure
+
+Linux as a Server – Operation and Use Cases
+
+🔹 2. Installation & Configuration
+
+Ubuntu and CentOS Installation
+
+Installation Media and Types
+
+Custom Linux Server Setup
+
+Run Levels and Startup/Shutdown Sequence
+
+Logging In and Out of Linux
+
+🔹 3. Basic Commands & File Handling
+
+File & Directory Commands (ls, cp, mv, rm, mkdir, rmdir, cd, pwd, find, locate, diff, file, touch, ln, ln -s)
+
+Compression Commands (zip/unzip, gzip/gunzip, tar variants)
+
+Viewing and Filtering Commands (cat, head, tail, sort, grep, echo, man)
+
+System Monitoring Commands (ps, kill, who, whoami)
+
+Makefile Basics
+
+🔹 4. File Permissions & Access Control
+
+chmod, chown, chgrp Commands
+
+Access Control Lists (ACL)
+
+Users and Groups Management
+
+🔹 5. Networking and Remote Access
+
+telnet, ftp, ssh, sftp Commands
+
+I/O System Basics (mount, unmount)
+
+🔹 6. Text Editors
+
+vi/vim and gedit Editors
+
+Modes in vi, Editing, Find/Replace, Copy/Paste, Set Commands
+
+🔹 7. Shell Programming
+
+Introduction to Shells and Types (bash, csh, ksh, etc.)
+
+Shell Variables (Environment & User-defined)
+
+Shell Files (.bashrc, .profile, .bash_profile, .bash_logout)
+
+Positional Parameters & Command-line Arguments
+
+Arithmetic & Expressions (expr)
+
+Wildcards (*, ?)
+
+Input/Output with read and echo
+
+tput Command
+
+Decision Making (if, if-else, nested if, case)
+
+Loops (while, until, for), break & continue
+
+test Command (File, String Tests)
+
+Shell Metacharacters and Expansions
+
+Directory Stacks Manipulation
+
+Job Control and History
+
+Built-ins and Functions
+
+Shell Scripting Practice & Enterprise Use
+
+🔧 Module 2: Git / GitHub / GitLab (2 Theory + Lab)
+
+Introduction to Version Control Systems
+
+Installing and Configuring Git
+
+Creating GitHub/GitLab Repositories
+
+Core Git Commands (init, clone, add, commit, push, pull, branch, merge, status, log)
+
+Managing Code Repositories and Collaborative Workflows
+
+☁️ Module 3: Cloud Computing (16 Theory + 10 Lab)
+🔹 1. Cloud Fundamentals
+
+Introduction to Cloud Computing
+
+Cloud Paradigms, Characteristics & Benefits
+
+Components of Cloud Architecture
+
+Major Cloud Vendors (AWS, Azure, GCP)
+
+🔹 2. Cloud Service Models
+
+SaaS (Definition, Pros/Cons, Examples, Traditional Software vs SaaS)
+
+PaaS (Definition, Challenges of Cloud Environment)
+
+IaaS (Definition, Examples)
+
+Comparison of SaaS vs PaaS vs IaaS
+
+🔹 3. Virtualization & Private Clouds
+
+Virtualization Concept and Types
+
+Virtual Machine Provisioning and Migration
+
+Hypervisors
+
+Private Cloud Deployment Scenarios
+
+Organizational Use Cases of Cloud
+
+🔹 4. Administering & Monitoring Cloud
+
+Administering and Monitoring Cloud Services
+
+Cloud Benefits and Limitations
+
+Cloud Products and Solutions
+
+Cloud Pricing and Compute Services
+
+Deploying Applications Over Cloud
+
+🔹 5. Cloud Vendors & Platforms
+
+AWS:
+
+Elastic Cloud Compute (EC2)
+
+Dashboard Usage
+
+Launching Linux and Windows VMs
+
+Virtual Private Cloud (VPC) Setup
+
+Services – EC2, Lambda, S3 (Storage)
+
+Azure:
+
+Azure Portal, CLI, PowerShell
+
+Data Services (Azure SQL Database, Cosmos DB)
+
+Storage (Blob, File, Queue)
+
+Azure Functions
+
+🔹 6. Applied Cloud Use Cases
+
+Providing Solutions as SaaS using Available Systems
+
+Deploying AI and Analytics Workloads on Cloud (Mini Project)
